@@ -77,10 +77,6 @@ Research findings, statistical analyses, visualizations, and experimental result
 
 Relevant research papers, genomic databases, datasets, and scientific resources will be documented here.
 
-## 👥 Contributors
-
-Add research team members here.
-
 ## 📄 License
 
 The licensing information will be updated as the project develops.
